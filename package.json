@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "build:preview-assets": "node scripts/build-preview-assets.js"
+  },
+  "devDependencies": {
+    "dompurify": "3.5.1",
+    "mammoth": "1.13.0"
+  }
+}

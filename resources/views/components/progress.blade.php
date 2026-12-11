@@ -1,0 +1,2 @@
+@props(['value' => 0])
+<div class="bar-row"><div class="bar {{ $value >= 100 ? 'full' : '' }}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ $value }}"><span style="width: {{ $value }}%"></span></div><b>{{ $value }}%</b></div>
